@@ -6,12 +6,8 @@ In case you your own config already simply merge to match your needs.
 - clone the repo
 - copy .oh_my_zsh directory into $HOME
 - copy .zshrc file into $HOME (if already exisiting append/copy relevant settings)
-	- alternatively you can also create a symlink ~/.zshrc -> /home/eggerfeiel/zsh_setup/.zshrc	
+	- alternatively you can also create a symlink ~/.zshrc -> /home/$USER/zsh_setup/.zshrc	
 - execute zsh in your shell 
-
-## VSCode
-In order to have vscode also working out of the box (using code_setup and code_dvt_prepare aliases)
-simply clone https://bitbucket.vih.infineon.com/users/eggerfeiel/repos/vscode_setup/browse into /home/$USER
 
 ## Themes 
 If you want a different theme checkout https://github.com/ohmyzsh/ohmyzsh/wiki/Themes 
@@ -42,5 +38,9 @@ For proper representation of special characters in this setup install powerline 
 - change terminal font (Edit->Preferences->Appearance) to e.g. Meslo LG M DZ for Powerline Regular
 
 ## Symlinks 
-For the best experience you could simply create symlinks to all files within /zsh_setup instead of copying them to $HOMe 
+For the best experience you could simply create symlinks to all files within /zsh_setup instead of copying them to $HOME 
 - e.g. ln -s /home/$USER/zsh_setup/.zshrc /home/$USER/.zshrc 
+
+## Additional Info
+Author: Mario Egger-Feiel
+Modified by: Markus Klatzer
