@@ -1,13 +1,19 @@
 # ZSH Setup (including oh-my-zsh themes)
 
 The provided .zshrc can be used directly. 
-In case you your own config already simply merge to match your needs.
+In case you have your own config already simply merge to match your needs.
+Otherwise just execute the following commands:
 
-- clone the repo
-- copy .oh_my_zsh directory into $HOME
-- copy .zshrc file into $HOME (if already exisiting append/copy relevant settings)
-	- alternatively you can also create a symlink ~/.zshrc -> /home/$USER/zsh_setup/.zshrc	
-- execute zsh in your shell 
+```
+cd $HOME
+git clone ssh://git@bitbucket.vih.infineon.com:7999/~klatzer/zsh_fcv_setup.git
+cp -r $HOME/zsh_setup/.oh-my-zsh/ .oh-my-zsh/ 
+ln -s $HOME/zsh_setup/.zshrc $HOME/.zshrc
+ln -s $HOME/zsh_setup/.fzf.zsh $HOME/.fzf.zsh
+ln -s $HOME/zsh_setup/.tmux.conf $HOME/.tmux.conf
+```
+
+To execute, use command "zsh" in your terminal.
 
 ## Themes 
 If you want a different theme checkout https://github.com/ohmyzsh/ohmyzsh/wiki/Themes 
