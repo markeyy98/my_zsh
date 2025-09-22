@@ -1,0 +1,29 @@
+#project specific alias
+# some ClearCase-related aliases
+if [ ! -z "$CLEARCASE_ROOT" ]; then
+  # CLEARCASE_ROOT is set in the view context
+  alias ct="cleartool"
+  alias mt="multitool"
+  alias co='cleartool co'
+  alias ci='cleartool ci'
+  alias desc='cleartool desc'
+  alias unco='cleartool unco -rm'
+fi
+
+#for additional aliases check
+# $CAMINO_CSHRC
+# list of multiple cshrc files for alias and completes
+# for basic setup they are not needed
+
+# copied from .cshrc.camino
+# aliases to change directories
+# _unit : save the current unit to $_unit
+alias _unit='_u=`echo $PWD | sed -n "s|.*/units/\([^/]*\).*|\1|p"`; if [ ! -z "$_u" ]; then; _unit=$_u; unset _u; fi'
+
+#instead of getting user entered stuff just jumping to top dirs -> common usage!
+alias cdvob='_unit; cd $WORKAREA/'
+alias cdwork='_unit; cd $WORKAREA/'
+alias cddoc='_unit; cd $WORKAREA/doc/'
+alias cdenv='_unit; cd $WORKAREA/env/'
+alias cdunits='_unit; cd $WORKAREA/units/'
+alias cdunit='_unit; cd $WORKAREA/units/$_unit'
