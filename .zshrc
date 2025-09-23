@@ -1,5 +1,5 @@
 # Path to your oh-my-zsh installation.
-export ZSH_SETUP=$HOME/zsh_setup
+export ZSH_SETUP=$HOME/zsh_fcv_setup
 export ZSH=$ZSH_SETUP/.oh-my-zsh
 
 # set oh-my-zsh theme
