@@ -30,9 +30,9 @@ Very handy super fast fuzzy finder for your terminal.
 Copy the fzf directory to $HOME. 
 Copy .fzf.zsh into $HOME.
 In the given example .zshrc the fzf related settings are on the bottom. 
-- Ctrl+T: Start standard fuzzy search 
-- Ctrl+R: Starts fuzzy search in command history
-- Alt-C: Starts fuzzy search for directories + cd
+- Ctrl-t : Start standard fuzzy search 
+- Ctrl-r : Starts fuzzy search in command history
+- Alt-c : Starts fuzzy search for directories + cd
 
 ## TMUX setup
 In case you also want to use tmux: 
@@ -43,10 +43,10 @@ In case you also want to use tmux:
 	- Ctrl-x + % : Split terminal vertically
 	- Ctrl-x + M : Enter mouse mode
 	- Ctrl-x + m : Exit mouse mode
-	- Ctrl-x + D : Suspend session
+	- Ctrl-x + d : Suspend session
 	- tmux a : attach to most recent session
-	- Ctrl-x + S : List sessions
-	- Ctrl-x + X : Kill panes (and ultimately sessions)
+	- Ctrl-x + s : List sessions
+	- Ctrl-x + x : Kill panes (and ultimately sessions)
 - For full functionality reset terminal after suspending or exiting tmux (command: reset)
 
 ## Fonts 
