@@ -308,7 +308,7 @@ alias gitl="git log --graph --pretty=format:'%C(bold red)%h%C(reset) -%C(bold ye
 alias gitst="git status"
 alias fcvj="fcv -xavcs JOBS"
 alias fcvp="fcv -xavcs PENDING"
-alias fcvs="fcv -xavcs SUM"
+# alias fcvs="fcv -xavcs SUM"
 _fzf_comprun() {
 	local= command=$1
 	shift
@@ -336,17 +336,7 @@ setenv() {
   eval "export $1=$2" 
 }
 export FZF_ALT_C_COMMAND='find . -type d -print'
-export FZF_ALT_C_OPTS
-
-
-
-
-
-
-
-
-
-='--preview "tree -C {} | head -200" --bind "shift-up:preview-page-up,shift-down:preview-page-down"'
+export FZF_ALT_C_OPTS='--preview "tree -C {} | head -200" --bind "shift-up:preview-page-up,shift-down:preview-page-down"'
 export PATH="$HOME/local/rust/bin:$PATH"
 # export PATH="$HOME/local/bin:$PATH"
 
