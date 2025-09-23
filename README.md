@@ -31,7 +31,8 @@ Copy the fzf directory to $HOME.
 Copy .fzf.zsh into $HOME.
 In the given example .zshrc the fzf related settings are on the bottom. 
 - Ctrl+T: Start standard fuzzy search 
-- Ctrl+R: Starts fuzzy search in command history 
+- Ctrl+R: Starts fuzzy search in command history
+- Alt-C: Starts fuzzy search for directories + cd
 
 ## TMUX setup
 In case you also want to use tmux: 
@@ -43,9 +44,16 @@ For proper representation of special characters in this setup install powerline 
 - execute install.sh within font_master 
 - change terminal font (Edit->Preferences->Appearance) to e.g. Meslo LG M DZ for Powerline Regular
 
-## Symlinks 
-For the best experience you could simply create symlinks to all files within /zsh_setup instead of copying them to $HOME 
-- e.g. ln -s /home/$USER/zsh_setup/.zshrc /home/$USER/.zshrc 
+## Additional Features and Aliases
+Included features of this zsh configuration are
+- autocompletion matching latest commands (up-key)
+- autocompletion matching files and directories (tab)
+- color coded spell checking for commands
+- Git-info of branch and status
+- Pwd included
+- Fancy git status (alias: gitst)
+- Fancy git log (alias: gitl)
+- Common FCV aliases (fcvj, fcvp, fcvs)
 
 ## Additional Info
 Author: Mario Egger-Feiel

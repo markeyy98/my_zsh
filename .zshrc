@@ -308,6 +308,7 @@ alias gitl="git log --graph --pretty=format:'%C(bold red)%h%C(reset) -%C(bold ye
 alias gitst="git status"
 alias fcvj="fcv -xavcs JOBS"
 alias fcvp="fcv -xavcs PENDING"
+alias fcvs="fcv -xavcs SUM"
 _fzf_comprun() {
 	local= command=$1
 	shift
