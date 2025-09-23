@@ -36,8 +36,18 @@ In the given example .zshrc the fzf related settings are on the bottom.
 
 ## TMUX setup
 In case you also want to use tmux: 
-- Copy .tmux.conf into $HOME. 
 - Start a new tmux session: tmux new -s "session_name"
+- Key binding is reset from Ctrl-b to Ctrl-x
+- Starting guide for tmux commands:
+	- Ctrl-x + " : Split terminal horizontally
+	- Ctrl-x + % : Split terminal vertically
+	- Ctrl-x + M : Enter mouse mode
+	- Ctrl-x + m : Exit mouse mode
+	- Ctrl-x + D : Suspend session
+	- tmux a : attach to most recent session
+	- Ctrl-x + S : List sessions
+	- Ctrl-x + X : Kill panes (and ultimately sessions)
+- For full functionality reset terminal after suspending or exiting tmux (command: reset)
 
 ## Fonts 
 For proper representation of special characters in this setup install powerline font.
