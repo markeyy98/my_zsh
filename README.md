@@ -1,4 +1,4 @@
-# ZSH Setup (including oh-my-zsh themes)
+# ZSH Setup for FCV
 
 The provided .zshrc can be used directly. 
 In case you have your own config already simply merge to match your needs.
@@ -7,10 +7,10 @@ Otherwise just execute the following commands:
 ```
 cd $HOME
 git clone ssh://git@bitbucket.vih.infineon.com:7999/~klatzer/zsh_fcv_setup.git
-cp -r $HOME/zsh_setup/.oh-my-zsh/ .oh-my-zsh/ 
-ln -s $HOME/zsh_setup/.zshrc $HOME/.zshrc
-ln -s $HOME/zsh_setup/.fzf.zsh $HOME/.fzf.zsh
-ln -s $HOME/zsh_setup/.tmux.conf $HOME/.tmux.conf
+cp -r $HOME/zsh_fcv_setup/.oh-my-zsh/ .oh-my-zsh/ 
+ln -s $HOME/zsh_fcv_setup/.zshrc $HOME/.zshrc
+ln -s $HOME/zsh_fcv_setup/.fzf.zsh $HOME/.fzf.zsh
+ln -s $HOME/zsh_fcv_setup/.tmux.conf $HOME/.tmux.conf
 ```
 
 To execute, use command "zsh" in your terminal.
@@ -46,9 +46,9 @@ For proper representation of special characters in this setup install powerline 
 
 ## Additional Features and Aliases
 Included features of this zsh configuration are
-- autocompletion matching latest commands (up-key)
-- autocompletion matching files and directories (tab)
-- color coded spell checking for commands
+- Autocompletion matching latest commands (up-key)
+- Autocompletion matching files and directories (tab)
+- Color coded spell checking for commands
 - Git-info of branch and status
 - Pwd included
 - Fancy git status (alias: gitst)
@@ -56,5 +56,5 @@ Included features of this zsh configuration are
 - Common FCV aliases (fcvj, fcvp, fcvs)
 
 ## Additional Info
-Author: Mario Egger-Feiel
+Original author: Mario Egger-Feiel, 
 Modified by: Markus Klatzer
