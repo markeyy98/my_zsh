@@ -7,10 +7,13 @@ Otherwise just execute the following commands:
 ```
 cd $HOME
 git clone ssh://git@bitbucket.vih.infineon.com:7999/~klatzer/zsh_fcv_setup.git
+
 cp -r $HOME/zsh_fcv_setup/.oh-my-zsh/ .oh-my-zsh/ 
 ln -s $HOME/zsh_fcv_setup/.zshrc $HOME/.zshrc
 ln -s $HOME/zsh_fcv_setup/.fzf.zsh $HOME/.fzf.zsh
 ln -s $HOME/zsh_fcv_setup/.tmux.conf $HOME/.tmux.conf
+ln -s $HOME/zsh_fcv_setup/fzf $HOME/fzf
+ln -s $HOME/zsh_fcv_setup/.vimrc $HOME/.vimrc
 ```
 
 To execute, use command "zsh" in your terminal.
