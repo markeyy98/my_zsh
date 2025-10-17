@@ -44,7 +44,7 @@ In case you also want to use tmux:
 	- Ctrl-x + M : Enter mouse mode
 	- Ctrl-x + m : Exit mouse mode
 	- Ctrl-x + d : Suspend session
-	- tmux a : attach to most recent session
+	- tmux a : Attach to most recent session
 	- Ctrl-x + s : List sessions
 	- Ctrl-x + x : Kill panes (and ultimately sessions)
 - For full functionality reset terminal after suspending or exiting tmux (command: reset)
@@ -61,9 +61,10 @@ Included features of this zsh configuration are
 - Color coded spell checking for commands
 - Git-info of branch and status
 - Pwd included
-- Fancy git status (alias: gitst)
 - Fancy git log (alias: gitl)
+- Color coded git status and git diff
 - Common FCV aliases (fcvj, fcvp, fcvs)
+- Delete words (Ctrl-Back, Ctrl-Del)
 
 ## Additional Info
 Original author: Mario Egger-Feiel, 
