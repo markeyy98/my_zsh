@@ -33,23 +33,23 @@ Very handy super fast fuzzy finder for your terminal.
 Copy the fzf directory to $HOME. 
 Copy .fzf.zsh into $HOME.
 In the given example .zshrc the fzf related settings are on the bottom. 
-- Ctrl-t : Start standard fuzzy search 
-- Ctrl-r : Starts fuzzy search in command history
-- Alt-c : Starts fuzzy search for directories + cd
+- Ctrl-T : Start standard fuzzy search 
+- Ctrl-R : Starts fuzzy search in command history
+- Alt-C  : Starts fuzzy search for directories + cd
 
 ## TMUX setup
 In case you also want to use tmux: 
 - Start a new tmux session: tmux new -s "session_name"
-- Key binding is reset from Ctrl-b to Ctrl-x
+- Key binding is reset from Ctrl-B to Ctrl-X
 - Starting guide for tmux commands:
-	- Ctrl-x + " : Split terminal horizontally
-	- Ctrl-x + % : Split terminal vertically
-	- Ctrl-x + M : Enter mouse mode
-	- Ctrl-x + m : Exit mouse mode
-	- Ctrl-x + d : Suspend session
-	- tmux a : Attach to most recent session
-	- Ctrl-x + s : List sessions
-	- Ctrl-x + x : Kill panes (and ultimately sessions)
+	- Ctrl-X + " : Split terminal horizontally
+	- Ctrl-X + % : Split terminal vertically
+	- Ctrl-X + M : Enter mouse mode
+	- Ctrl-X + m : Exit mouse mode
+	- Ctrl-X + d : Suspend session
+	- tmux a     : Attach to most recent session
+	- Ctrl-X + s : List sessions
+	- Ctrl-X + x : Kill panes (and ultimately sessions)
 - For full functionality reset terminal after suspending or exiting tmux (command: reset)
 
 ## Fonts 
@@ -65,10 +65,14 @@ Included features of this zsh configuration are
 - Git-info of branch and status
 - Pwd included
 - Fancy git log (alias: gitl)
-- Color coded git status and git diff
+- Color coded git status (alias: gits) and git diff
 - Common FCV aliases (fcvj, fcvp, fcvs)
 - Delete words (Ctrl-Back, Ctrl-Del)
 
-## Additional Info
-Original author: Mario Egger-Feiel, 
-Modified by: Markus Klatzer
+## Alias Summary
+- gitst : colored git status
+- gitl  : colored git log incl. branch diagram
+- fcvp  : fcv -xavcs PEDING 
+- fcvj  : fcv -xavcs JOBS 
+- fcvs  : fcv -xavcs SUM
+Feel free to add your own in ~/.zshrc
