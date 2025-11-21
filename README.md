@@ -14,6 +14,8 @@ ln -s $HOME/zsh_fcv_setup/.fzf.zsh $HOME/.fzf.zsh
 ln -s $HOME/zsh_fcv_setup/.tmux.conf $HOME/.tmux.conf
 ln -s $HOME/zsh_fcv_setup/fzf $HOME/fzf
 ln -s $HOME/zsh_fcv_setup/.vimrc $HOME/.vimrc
+mkdir -p HOME/.config/terminator
+ln -s $HOME/zsh_fcv_setup/terminator/config $HOME/.config/terminator/config
 ```
 
 To execute, use command "zsh" in your terminal.
@@ -36,6 +38,15 @@ In the given example .zshrc the fzf related settings are on the bottom.
 - Ctrl-T : Start standard fuzzy search 
 - Ctrl-R : Starts fuzzy search in command history
 - Alt-C  : Starts fuzzy search for directories + cd
+
+## Terminator
+Terminal emulator for multiplexing
+- alias: tm
+- Ctrl-Shift-O: Split horizontally
+- Ctrl-Shift-E: Split vertically
+- Ctrl-Shift-W: Close window
+- Ctrl-Q: Close terminator
+Customize on right click > Preferences or in config file
 
 ## TMUX setup
 In case you also want to use tmux: 

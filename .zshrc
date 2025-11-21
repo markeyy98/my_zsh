@@ -320,6 +320,7 @@ alias gitst="git status"
 alias fcvj="fcv -xavcs JOBS"
 alias fcvp="fcv -xavcs PENDING"
 alias fcvs="fcv -xavcs SUM"
+alias tm="terminator -mTb &"
 # alias fcvs="fcv -xavcs SUM"
 _fzf_comprun() {
 	local= command=$1
@@ -363,6 +364,9 @@ export ANT=/opt/dvt_20.1.31/AMIQ/eclipse/plugins/org.apache.ant_1.10.1.v20170504
 # ctrl + backspace & ctrl + del keybindings
 bindkey '^H' backward-kill-word
 bindkey '^[[3;5~' kill-word
+# Autocomplete with latest command starting with typed chars ( CTRL+J / CTRL+K )
+bindkey '^K' up-line-or-beginning-search
+bindkey '^J' down-line-or-beginning-search
 
 export VISUAL="nano"
 export EDITOR="nano"
@@ -371,11 +375,13 @@ export EDITOR="nano"
 #[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # fzf 
+# export FZF_DEFAULT_COMMAND='grep -lRd skip ../xargs {.,}*'
 export FZF_DEFAULT_COMMAND='find ./ -follow -type f'
 #~ export FZF_DEFAULT_COMMAND='recursive_find_depth .'
 export FZF_CTRL_T_COMMAND='find . -follow -type f -maxdepth 1 -print; find . -follow -type f -mindepth 2 -maxdepth 2 -print; find . -follow -type f -mindepth 3 -maxdepth 3 -print; find . -follow -type f -mindepth 4 -maxdepth 4 -print; find . -follow -type f -mindepth 5 -maxdepth 5 -print; find . -follow -type f -mindepth 6 -maxdepth 6 -print; find . -follow -type f -mindepth 7 -maxdepth 7 -print; find . -follow -type f -mindepth 8 -maxdepth 8 -print; find . -follow -type f -mindepth 9 -maxdepth 9 -print; find . -follow -type f -mindepth 10 -maxdepth 10 -print; find . -follow -type f -mindepth 11 -maxdepth 11 -print; find . -follow -type f -mindepth 12 -maxdepth 12 -print; find . -follow -type f -mindepth 13 -maxdepth 13 -print; find . -follow -type f -mindepth 14 -maxdepth 14 -print; find . -follow -type f -mindepth 15 -maxdepth 15 -print; '
-# export FZF_CTRL_T_COMMAND='find . -follow -type f -maxdepth 1 -print; find . -follow -type f -mindepth 1 -maxdepth 2 -print; find . -follow -type f -mindepth 2 -maxdepth 3 -print; find . -follow -type f -mindepth 3 -maxdepth 4 -print; find . -follow -type f -mindepth 4 -maxdepth 5 -print; find . -follow -type f -mindepth 5 -maxdepth 6 -print; find . -follow -type f -mindepth 6 -maxdepth 7 -print; find . -follow -type f -mindepth 7 -maxdepth 8 -print; find . -follow -type f -mindepth 8 -maxdepth 9 -print; find . -follow -type f -mindepth 9 -maxdepth 10 -print; find . -follow -type f -mindepth 10 -maxdepth 11 -print; find . -follow -type f -mindepth 11 -maxdepth 12 -print; find . -follow -type f -mindepth 12 -maxdepth 13 -print; find . -follow -type f -mindepth 13 -maxdepth 14 -print; find . -follow -type f -mindepth 14 -maxdepth 15 -print; '
+# export FZF_CTRL_T_COMMAND='grep -lRd skip . {.,}*'
 export FZF_CTRL_T_OPTS="--preview='cat {}' --bind shift-up:preview-page-up,shift-down:preview-page-down"
+# export FZF_CTRL_T_OPTS="--preview='cat {} | grep --color=always {}' --bind shift-up:preview-page-up,shift-down:preview-page-down"
 #~ export FZF_CTRL_T_OPTS=""
 # export FZF_CTRL_T_OPTS="--preview='bat --style=numbers --color=always --line-range :500 {}' --bind shift-up:preview-page-up,shift-down:preview-page-down"
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
