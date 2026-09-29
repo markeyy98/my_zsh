@@ -133,6 +133,10 @@ function tolsf() {
 
 #######################################################################################
 ## VS CODE
+#
+[[ "$TERM_PROGRAM" == "vscode" ]] && [[ -n "$IFX_VSCODE_ROOT" ]] && \
+  source "${IFX_VSCODE_ROOT}/VSCode-linux-x64/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-rc.zsh"
+
 code_setup () {
 	export IFX_VSCODE_SETUP=$HOME/vscode_setup
 	module unload vscode
