@@ -64,8 +64,8 @@ precmd() {
     
     # Format elapsed time based on duration
     if (( elapsed < 1000 )); then
-      time_str=""
-      # time_str="${elapsed}ms ◷"
+#      time_str=""
+      time_str="${elapsed}ms ◷"
     elif (( elapsed < 60000 )); then
       time_str="$(printf "%.1f" $((elapsed))e-3)s ◷"
     elif (( elapsed < 3600000 )); then
