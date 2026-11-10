@@ -133,9 +133,6 @@ function tolsf() {
 
 #######################################################################################
 ## VS CODE
-[[ "$TERM_PROGRAM" == "vscode" ]] && [[ -n "$IFX_VSCODE_ROOT" ]] && \
-  source "${IFX_VSCODE_ROOT}/VSCode-linux-x64/resources/app/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-rc.zsh"
-
 code_setup () {
 	export IFX_VSCODE_SETUP=$HOME/vscode_setup
 	module unload vscode
@@ -324,8 +321,7 @@ alias fcvj="fcv -xavcs JOBS"
 alias fcvp="fcv -xavcs PENDING"
 alias fcvs="fcv -xavcs SUM"
 alias tm="terminator -mTb &"
-alias tmux="tmux -S \$HOME/.tmux/tmux-socket"
-
+# alias fcvs="fcv -xavcs SUM"
 _fzf_comprun() {
 	local= command=$1
 	shift
@@ -374,8 +370,6 @@ bindkey '^J' down-line-or-beginning-search
 
 export VISUAL="nano"
 export EDITOR="nano"
-# export TMUX_TMPDIR="/opt/tmp_share/klatzer/"
-export TMUX_TMPDIR="$HOME/.tmux/tmp"
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 #[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
@@ -398,4 +392,3 @@ unsetopt autopushd
 
 # PROMPT='%{$fg[yellow]%}[%D{%f/%m/%y} %D{%L:%M:%S}] '$PROMPT
 
-setenv PATH "/opt/alan_data:$PATH"
