@@ -30,9 +30,13 @@ export LC_CTYPE=en_US.UTF-8
 # Uncomment the following line to change how often to auto-update (in days).s
 # export UPDATE_ZSH_DAYS=13
 
-# fixing colors with tmux
-export TERM=xterm-256color
-export COLORTERM=truecolor
+# Keep TERM from the outer terminal/tmux and only provide a truecolor hint.
+# Forcing TERM in Camino/tmux caused prompt input displacement.
+[[ -z $COLORTERM ]] && export COLORTERM=truecolor
+
+# Do not force local Copilot runtime in Camino/tmux: older hosts can miss
+# required glibc/libstdc++ symbols. Let copilot -ifx-force-bsub choose remote.
+unset IFX_COPILOT_CLI_RUN_LOCAL
 
 # Uncomment the following line if pasting URLs and other text is messed up.
 DISABLE_MAGIC_FUNCTIONS="true"
